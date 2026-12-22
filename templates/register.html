@@ -1,0 +1,17 @@
+{{define "register.html"}}{{template "header" .}}
+<div class="eyebrow">Начните своё путешествие</div>
+<h1>Создайте аккаунт 🌸</h1>
+{{if .Error}}<div class="error">{{.Error}}</div>{{end}}
+<form method="post" action="/register">
+  <label>Логин
+    <input name="username" placeholder="Например, alex" autocomplete="username" required>
+  </label>
+  <label>Электронная почта
+    <input name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+  </label>
+  <label>Пароль
+    <input name="password" type="password" placeholder="Придумайте пароль" autocomplete="new-password" required>
+  </label>
+  <button class="primary" type="submit">Создать аккаунт</button>
+</form>
+{{template "footer" .}}{{end}}

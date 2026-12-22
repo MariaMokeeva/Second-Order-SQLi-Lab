@@ -1,0 +1,11 @@
+{{define "profile.html"}}{{template "header" .}}
+<div class="profile-head">
+  <div class="avatar">{{printf "%.1s" .Username}}</div>
+  <div><div class="eyebrow">Ваше пространство</div><h1>Привет, {{.Username}}!</h1></div>
+</div>
+<div class="details">
+  <div class="detail"><span>Логин</span><strong>{{.Username}}</strong></div>
+  <div class="detail"><span>Email</span><strong>{{.Email}}</strong></div>
+  <div class="detail"><span>Статус</span><strong class="status">● Активен</strong></div>
+</div>
+{{template "footer" .}}{{end}}
